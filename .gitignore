@@ -1,0 +1,19 @@
+# Data
+input/
+output/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets
+.env
+
+# IDE
+.cursor/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
